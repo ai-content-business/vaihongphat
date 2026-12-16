@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#a8d1bc">
+<title>Cửa Hàng Vải Hồng Phát | Vải may mặc chất lượng</title>
+<style>
+:root{--bg:#f2f7f4;--surface:#ffffff;--pastel:#a8d1bc;--pastel-soft:#e3f0e9;--pastel-deep:#7fb398;--blush:#f7e8e0;--blush-line:#e8cfc2;--ink:#11221a;--muted:#3d5247;--accent:#9e4429;--accent-btn:#1d4d38;--line:#cfe0d6}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg)}button,input,select{font:inherit}button{cursor:pointer}
+.top{background:var(--pastel);color:var(--ink);text-align:center;padding:10px 14px;font-size:12px;font-weight:700;letter-spacing:.6px;border-bottom:1px solid var(--pastel-deep)}
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:17px 22px;display:flex;align-items:center;gap:25px}
+.logo{font-family:Georgia,serif;font-size:clamp(13px,1.4vw,17px);letter-spacing:1px;color:var(--accent-btn);font-weight:bold;white-space:nowrap}.logo .hp{font-size:clamp(20px,2.6vw,30px);font-weight:800;letter-spacing:1.5px}.logo small{display:block;font:9px Arial;font-weight:700;letter-spacing:3px;color:var(--accent);margin-top:3px}
+.links{display:flex;gap:22px;margin:auto}.links a{color:var(--ink);text-decoration:none;font-size:13px;font-weight:600}.links a:hover{color:var(--accent)}
+.nav-actions{display:flex;gap:10px;align-items:center}.iconbtn{border:1px solid var(--pastel-deep);background:var(--pastel-soft);border-radius:50px;padding:10px 14px;color:var(--ink);font-weight:600;transition:.2s}.iconbtn:hover{background:var(--pastel)}
+.hero{background:linear-gradient(90deg,rgba(236,245,240,.95) 0%,rgba(236,245,240,.82) 52%,rgba(236,245,240,.35) 100%),url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1800&q=85') center/cover;min-height:440px;display:flex;align-items:center;color:var(--ink);border-bottom:1px solid var(--line)}
+.hero-inner{max-width:1180px;width:100%;margin:auto;padding:65px 25px}.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:700}.hero h1{font:clamp(38px,6vw,66px)/1.08 Georgia,serif;max-width:620px;margin:18px 0;color:var(--ink);font-weight:700}.hero p{max-width:470px;line-height:1.8;color:#22382d;font-size:15px;font-weight:500}.primary{background:var(--accent-btn);color:#fff;border:0;padding:14px 24px;border-radius:4px;font-weight:700;margin-top:13px;transition:.2s}.primary:hover{background:#133828}
+.wrap{max-width:1180px;margin:auto;padding:60px 22px}.section-head{text-align:center;margin-bottom:30px}.section-head span{color:var(--accent);letter-spacing:2px;text-transform:uppercase;font-size:11px;font-weight:700}.section-head h2{font:34px Georgia,serif;margin:10px 0;color:var(--ink)}.section-head p{color:var(--muted);font-size:14px}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.cat{position:relative;height:170px;overflow:hidden;background:var(--pastel-soft);border:1px solid var(--line);border-radius:6px;cursor:pointer}.cat img{width:100%;height:100%;object-fit:cover;transition:.4s}.cat:hover img{transform:scale(1.06)}.cat strong{position:absolute;bottom:0;left:0;right:0;padding:35px 15px 14px;color:#fff;background:linear-gradient(transparent,rgba(17,34,26,.82));font:20px Georgia,serif}
+.toolbar{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin:25px 0}.search{border:1px solid var(--pastel-deep);background:var(--surface);color:var(--ink);padding:12px 14px;min-width:220px;border-radius:4px}.search::placeholder{color:var(--muted)}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{background:var(--surface);border:1px solid var(--pastel-deep);padding:10px 14px;color:var(--ink);font-size:12px;font-weight:600;border-radius:4px;transition:.2s}.filter.active,.filter:hover{background:var(--pastel);border-color:var(--accent-btn);color:var(--ink);font-weight:700}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product{border:1px solid var(--line);background:var(--surface);min-width:0;border-radius:6px;overflow:hidden;box-shadow:0 4px 14px rgba(17,34,26,.05)}.product img{width:100%;height:220px;object-fit:cover;background:var(--pastel-soft)}.product-info{padding:15px}.tag{font-size:10px;color:var(--accent);text-transform:uppercase;letter-spacing:1px;font-weight:700}.product h3{font:19px Georgia,serif;margin:8px 0;color:var(--ink)}.desc{font-size:12px;color:var(--muted);min-height:30px;line-height:1.5}.price{font-weight:700;color:var(--accent-btn);margin:12px 0;font-size:16px}.price small{font-weight:normal;color:var(--muted)}.add{width:100%;border:1px solid var(--pastel-deep);background:var(--pastel-soft);color:var(--ink);padding:11px;font-weight:700;border-radius:4px;transition:.2s}.add:hover{background:var(--accent-btn);border-color:var(--accent-btn);color:#fff}
+.promise{background:var(--blush);border:1px solid var(--blush-line);border-radius:8px;display:grid;grid-template-columns:repeat(3,1fr);gap:25px;padding:35px;text-align:center}.promise b{font:20px Georgia,serif;color:var(--ink)}.promise p{font-size:13px;color:var(--muted);line-height:1.6}
+footer{background:var(--pastel);color:var(--ink);padding:45px 22px;border-top:1px solid var(--pastel-deep)}.foot{max-width:1180px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}.foot .logo{color:var(--ink) !important}.foot p,.foot a{color:#1c3327;font-size:13px;line-height:1.8;text-decoration:none;font-weight:500}.foot a:hover{color:var(--accent);text-decoration:underline}.foot h3{font:20px Georgia,serif;color:var(--ink)}
+.cart-panel{position:fixed;z-index:20;right:0;top:0;height:100%;width:min(410px,100%);background:var(--surface);color:var(--ink);box-shadow:-10px 0 40px #0002;padding:23px;transform:translateX(110%);transition:.25s;overflow:auto}.cart-panel.open{transform:translateX(0)}.cart-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.cart-row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:15px 0;font-size:13px}.cart-row input{width:55px;padding:5px;border:1px solid var(--pastel-deep);border-radius:3px;color:var(--ink)}.total{display:flex;justify-content:space-between;font-weight:bold;margin:22px 0;color:var(--ink)}.close{border:0;background:none;font-size:24px;color:var(--ink)}.checkout{width:100%;background:var(--accent-btn);color:#fff;border:0;padding:14px;font-weight:700;border-radius:4px}.checkout:hover{background:#133828}.empty{color:var(--muted);padding:25px 0}.overlay{display:none;position:fixed;inset:0;background:#0006;z-index:19}.overlay.show{display:block}
+@media(max-width:800px){.links{display:none}.nav{justify-content:space-between}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr);gap:12px}.product img{height:175px}.wrap{padding:42px 15px}.hero{min-height:390px}.promise{grid-template-columns:1fr;padding:25px}.foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1}}
+@media(max-width:420px){.logo{font-size:11px;letter-spacing:.4px}.logo .hp{font-size:16px;letter-spacing:.8px}.nav{padding:13px}.hero-inner{padding:50px 20px}.products{gap:9px}.product-info{padding:11px}.product img{height:145px}.product h3{font-size:16px}.search{width:100%}.toolbar{align-items:stretch}}
+.modal-box{display:none;position:fixed;inset:0;z-index:30;background:rgba(17,34,26,.45);align-items:center;justify-content:center;padding:16px}.modal-box.show{display:flex}.modal-card{background:var(--surface);color:var(--ink);border:1px solid var(--pastel-deep);border-radius:8px;max-width:440px;width:100%;padding:22px;box-shadow:0 16px 40px rgba(17,34,26,.18)}.modal-card h3{margin:0 0 10px;font:20px Georgia,serif;color:var(--ink)}.modal-card pre{white-space:pre-wrap;font-family:inherit;font-size:13px;line-height:1.6;background:var(--pastel-soft);padding:12px;border-radius:6px;border:1px solid var(--line);color:var(--ink);margin:10px 0 16px}.modal-ok{background:var(--accent-btn);color:#fff;border:0;padding:10px 18px;border-radius:4px;font-weight:700;float:right}
+</style>
+</head>
+<body>
+<div class="top">VẢI ĐẸP MỖI NGÀY · GIAO HÀNG TOÀN QUỐC</div>
+<header><nav class="nav">
+  <a class="logo" href="#home" style="text-decoration:none">CỬA HÀNG VẢI <span class="hp">HỒNG PHÁT</span><small>CHẤT LIỆU TẠO PHONG CÁCH</small></a>
+  <div class="links"><a href="#home">Trang chủ</a><a href="#categories">Danh mục vải</a><a href="#products">Sản phẩm</a><a href="#contact">Liên hệ</a></div>
+  <div class="nav-actions"><button class="iconbtn" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">⌕ Tìm vải</button><button class="iconbtn" onclick="openCart()">Giỏ hàng (<span id="cart-count">0</span>)</button></div>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner"><div class="eyebrow">Bộ sưu tập chất liệu mới</div><h1>Chạm vào chất vải, cảm nhận khác biệt.</h1><p>Khám phá những chất liệu vải được tuyển chọn cho thời trang, may mặc và sáng tạo phong cách riêng của bạn.</p><button class="primary" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">KHÁM PHÁ SẢN PHẨM →</button></div></section>
+<section class="wrap" id="categories"><div class="section-head"><span>Khám phá theo chất liệu</span><h2>Danh mục vải</h2><p>Tìm chất liệu phù hợp cho từng ý tưởng may mặc.</p></div>
+<div class="categories">
+<div class="cat" onclick="setFilter('Cotton')"><img src="https://images.unsplash.com/photo-1605000797499-95a51c5269ae?auto=format&fit=crop&w=700&q=80" alt="Vải cotton"><strong>Vải Cotton</strong></div>
+<div class="cat" onclick="setFilter('Linen')"><img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=700&q=80" alt="Vải linen"><strong>Vải Linen</strong></div>
+<div class="cat" onclick="setFilter('Lụa')"><img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=700&q=80" alt="Vải lụa"><strong>Vải Lụa</strong></div>
+<div class="cat" onclick="setFilter('Kaki')"><img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=700&q=80" alt="Vải kaki"><strong>Vải Kaki</strong></div>
+</div></section>
+<section class="wrap" id="products" style="padding-top:15px"><div class="section-head"><span>Tuyển chọn dành cho bạn</span><h2>Sản phẩm nổi bật</h2><p>Giá tham khảo theo mét vải. Liên hệ để xác nhận màu và tồn kho.</p></div>
+<div class="toolbar"><input id="search" class="search" placeholder="Tìm tên vải..." oninput="renderProducts()"><div class="filters" id="filters"><button class="filter active" onclick="setFilter('Tất cả')">Tất cả</button><button class="filter" onclick="setFilter('Cotton')">Cotton</button><button class="filter" onclick="setFilter('Linen')">Linen</button><button class="filter" onclick="setFilter('Lụa')">Lụa</button><button class="filter" onclick="setFilter('Kaki')">Kaki</button></div></div>
+<div class="products" id="product-list"></div>
+</section>
+<section class="wrap" style="padding-top:0"><div class="promise"><div><b>Chất liệu tuyển chọn</b><p>Thông tin sản phẩm rõ ràng, hỗ trợ chọn chất liệu theo nhu cầu.</p></div><div><b>Tư vấn tận tâm</b><p>Hỗ trợ khách hàng lựa chọn vải và số lượng phù hợp.</p></div><div><b>Giao hàng toàn quốc</b><p>Trao đổi phí vận chuyển và thời gian giao hàng khi xác nhận đơn.</p></div></div></section>
+</main>
+<footer id="contact"><div class="foot"><div><div class="logo" style="color:white">CỬA HÀNG VẢI <span class="hp">HỒNG PHÁT</span></div><p>Không gian mua sắm vải may mặc dành cho cá nhân, nhà may và xưởng thời trang.</p></div><div><h3>Thông tin</h3><p><a href="#products">Sản phẩm</a><br><a href="#categories">Danh mục vải</a><br><a href="#contact">Chính sách giao hàng</a></p></div><div><h3>Liên hệ đặt hàng</h3><p>Địa chỉ: 84 Đỗ Đức Dục<br>Hotline: 09xx xxx xxx<br>Zalo: Cập nhật số Zalo của shop<br>Email: shop@example.com</p></div></div></footer>
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+<aside class="cart-panel" id="cart"><div class="cart-head"><h2 style="font:25px Georgia">Giỏ hàng</h2><button class="close" onclick="closeCart()">×</button></div><div id="cart-items"></div><div class="total"><span>Tạm tính</span><span id="cart-total">0 ₫</span></div><button class="checkout" onclick="checkout()">GỬI YÊU CẦU ĐẶT HÀNG</button><p style="font-size:11px;color:var(--muted);line-height:1.6">Đơn hàng chưa được thanh toán. Shop sẽ liên hệ xác nhận giá, màu sắc, tồn kho và phí vận chuyển.</p></aside>
+<div class="modal-box" id="order-modal"><div class="modal-card"><h3 id="modal-title"></h3><p id="modal-desc" style="font-size:13px;color:var(--muted);margin:0"></p><pre id="modal-msg" style="display:none"></pre><button class="modal-ok" onclick="closeModal()">Đóng</button></div></div>
+<script>
+const products=[
+{id:1,name:"Cotton 100% mềm mịn",cat:"Cotton",price:85000,desc:"Thoáng mát, phù hợp áo sơ mi và váy.",img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?auto=format&fit=crop&w=700&q=80"},
+{id:2,name:"Linen tự nhiên",cat:"Linen",price:125000,desc:"Bề mặt mộc, thoáng khí, phong cách tối giản.",img:"https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=700&q=80"},
+{id:3,name:"Lụa satin cao cấp",cat:"Lụa",price:160000,desc:"Mềm rũ, bề mặt óng nhẹ, sang trọng.",img:"https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=700&q=80"},
+{id:4,name:"Kaki cotton",cat:"Kaki",price:110000,desc:"Đứng form, thích hợp quần và áo khoác.",img:"https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=700&q=80"},
+{id:5,name:"Cotton poplin",cat:"Cotton",price:95000,desc:"Mặt vải mịn, dễ may, ít nhăn hơn cotton thường.",img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=700&q=80"},
+{id:6,name:"Linen pha",cat:"Linen",price:99000,desc:"Nhẹ, thoáng, dễ ứng dụng hàng ngày.",img:"https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=700&q=80"},
+{id:7,name:"Lụa mềm rũ",cat:"Lụa",price:145000,desc:"Tạo độ rũ đẹp cho đầm và áo kiểu.",img:"https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=700&q=80"},
+{id:8,name:"Kaki thun",cat:"Kaki",price:118000,desc:"Co giãn nhẹ, bền và dễ vận động.",img:"https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=700&q=80"}
+];
+let filter="Tất cả",cart={};
+const money=n=>new Intl.NumberFormat("vi-VN").format(n)+" ₫";
+function renderProducts(){
+ const q=document.getElementById("search").value.toLowerCase();
+ const list=products.filter(p=>(filter==="Tất cả"||p.cat===filter)&&(p.name.toLowerCase().includes(q)||p.cat.toLowerCase().includes(q)));
+ document.getElementById("product-list").innerHTML=list.map(p=>`<article class="product"><img src="${p.img}" alt="${p.name}" loading="lazy"><div class="product-info"><div class="tag">${p.cat}</div><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price">${money(p.price)} <small>/ mét</small></div><button class="add" onclick="addToCart(${p.id})">＋ Thêm vào giỏ</button></div></article>`).join("")||"<p>Không tìm thấy sản phẩm phù hợp.</p>";
+ document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.textContent.trim()===filter));
+}
+function setFilter(c){filter=c;renderProducts();document.getElementById("products").scrollIntoView({behavior:"smooth"})}
+function addToCart(id){cart[id]=(cart[id]||0)+1;renderCart();openCart()}
+function renderCart(){
+ let count=Object.values(cart).reduce((a,b)=>a+b,0),total=0;document.getElementById("cart-count").textContent=count;
+ const rows=Object.entries(cart).map(([id,qty])=>{let p=products.find(x=>x.id==id);total+=p.price*qty;return `<div class="cart-row"><div><b>${p.name}</b><br><span style="color:var(--muted)">${money(p.price)} / mét</span><br><button style="border:0;background:none;color:var(--accent);font-weight:700;padding:7px 0" onclick="removeItem(${id})">Xóa</button></div><div><input type="number" min="1" value="${qty}" onchange="changeQty(${id},this.value)"> mét</div></div>`}).join("");
+ document.getElementById("cart-items").innerHTML=rows||'<div class="empty">Giỏ hàng đang trống. Hãy chọn sản phẩm bạn yêu thích nhé!</div>';
+ document.getElementById("cart-total").textContent=money(total);
+}
+function changeQty(id,n){cart[id]=Math.max(1,parseInt(n)||1);renderCart()}
+function removeItem(id){delete cart[id];renderCart()}
+function openCart(){document.getElementById("cart").classList.add("open");document.getElementById("overlay").classList.add("show")}
+function closeCart(){document.getElementById("cart").classList.remove("open");document.getElementById("overlay").classList.remove("show")}
+function showModal(title,desc,msg){
+ document.getElementById("modal-title").textContent=title;
+ document.getElementById("modal-desc").textContent=desc;
+ const pre=document.getElementById("modal-msg");
+ if(msg){pre.textContent=msg;pre.style.display="block"}else{pre.style.display="none"}
+ document.getElementById("order-modal").classList.add("show");
+}
+function closeModal(){document.getElementById("order-modal").classList.remove("show")}
+function checkout(){
+ if(!Object.keys(cart).length){showModal("Giỏ hàng đang trống","Vui lòng chọn ít nhất một sản phẩm trước khi gửi yêu cầu đặt hàng.","");return}
+ let lines=Object.entries(cart).map(([id,qty])=>{let p=products.find(x=>x.id==id);return `- ${p.name}: ${qty} mét x ${money(p.price)}`});
+ let total=Object.entries(cart).reduce((s,[id,qty])=>s+products.find(p=>p.id==id).price*qty,0);
+ let msg=`Xin chào Cửa Hàng Vải Hồng Phát, tôi muốn đặt hàng:\n${lines.join("\n")}\nTạm tính: ${money(total)}\nVui lòng liên hệ xác nhận đơn hàng.`;
+ showModal("Yêu cầu đặt hàng","Đã tạo nội dung yêu cầu đặt hàng. Hãy cấu hình số Zalo/điện thoại của shop để nhận đơn trực tiếp.",msg);
+}
+renderProducts();renderCart();
+</script>
+</body></html>
